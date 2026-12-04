@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    background-color: rgb(247, 247, 247);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.list {
+    background-color: #d53369;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 10px 10px 10px lightgray;
+}
+
+.list li {
+    list-style-type: none;
+    color: white;
+    font-weight: bold;
+    padding: 12px 32px;
+    margin-bottom: 4px;
+    transition: background 1s;
+}
+
+.list li:hover{
+    background-color: #b02151;
+}
+
+.list input {
+    accent-color: #daae51;
+}
+
+.list input:checked + span {
+    text-decoration: line-through;
+}
+
+.list li:has(input:checked) {
+    background-color: #f0ab1a;
+    color: #d53369;
+}
+
