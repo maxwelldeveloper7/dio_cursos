@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    background-color: rgb(247, 247, 247);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    border-radius: 8px;
+    background: #d53369;
+    animation-name: exemplo;
+    animation-duration: 10s;
+    animation-delay: 2s;
+    animation-iteration-count: 3;
+}
+
+@keyframes exemplo {
+    0% {
+        background: palegreen;
+    }
+    50% {
+        background: darkblue;
+    }
+    100% {
+        background: purple;
+    }
+}
